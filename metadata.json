@@ -1,0 +1,8 @@
+{
+  "name": "Remix 강사 지원서 평가 필터 System",
+  "description": "다문화 가족 초등 저학년 컴퓨터 및 향후 수업을 위한 규칙 기반 강사 평가 및 필터링 시스템",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
